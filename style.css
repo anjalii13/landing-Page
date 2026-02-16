@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#0b1020 ;
+    color: white;
+
+}
+
+.hero{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.title{
+    font-size: 50px;
+    opacity: 0;
+    transform: translateX(-400px)translateY(400px) ;
+font-weight: bolder;
+
+    animation: slidin 1s ease forwards;
+}
+
+.subtitle{
+    font-size: 20px;
+    opacity: 0;
+    transform:  translateY(40px);
+    animation: slidin 1s ease forwards;
+    animation-delay: 1s;
+
+
+}
+.btn{
+    height: 40px;
+    width: 120px;
+    border-radius: 40px;
+background: transparent;
+color: white;
+    border: 1px solid #506ecf;
+    opacity: 0;
+    transform: scale(0.7);
+    animation-delay: 2s;
+    animation: scaleup 1s ease forwards;
+    transition: transform 6s;
+
+}
+.cards{
+    display: flex;
+gap: 50px;
+
+    
+}
+.btn:hover{
+    background-color: #506ecf;
+}
+.card{
+    height: 150px;
+    width: 150px;
+    border: 1px solid #506ecf;
+    border-radius: 20px 0px 20px 0;
+    margin-top: 90px;
+    text-align: center;
+    padding: 45px;
+    transform: translateY(300px);
+    animation: card 2s ease forwards;
+}
+@keyframes slidin {
+   to{
+    transform: translateX(0) skewX(10deg);
+    opacity: 1;
+   }
+}
+@keyframes scaleup {
+    to{
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+@keyframes card {
+    to{
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background: #0b1020;
+    color:white;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+
+.title{
+    font-size:60px;
+    opacity:0;
+    transform:translateX(-120px);
+    animation: slideIn 1s ease forwards;
+}
+
+
+.subtitle{
+    font-size:24px;
+    opacity:0;
+    transform:translateY(40px);
+    animation: fadeUp 1s ease forwards;
+    animation-delay:0.5s;
+}
+
+
+.btn{
+    padding:12px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+
+    opacity:0;
+    transform:scale(0.7);
+    animation: zoomIn 0.8s ease forwards;
+    animation-delay:1s;
+
+    transition:transform 0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+
+.cards{
+    margin-top:40px;
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    padding:30px;
+    background:#1b233d;
+    border-radius:10px;
+
+    opacity:0;
+    transform:translateY(40px);
+    animation: cardUp 0.8s ease forwards;
+}
+
+/* stagger effect */
+/* .card:nth-child(1){ animation-delay:1.4s; }
+.card:nth-child(2){ animation-delay:1.7s; }
+.card:nth-child(3){ animation-delay:2s; }
+
+
+
+@keyframes slideIn{
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes zoomIn{
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes cardUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}  */
